@@ -1,0 +1,81 @@
+/* CONTAINER */
+.features-container {
+  min-height: 100vh;
+  background: #0b1d2a;
+  color: white;
+  text-align: center;
+  padding: 40px 16px;
+}
+
+/* TITLE */
+.features-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+/* GRID */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* BUTTONS */
+.feature-btn {
+  font-size: 2.2rem;          /* BIG text */
+  padding: 60px 30px;
+  min-height: 180px;          /* tall buttons */
+  border-radius: 22px;
+
+  width: 100%;
+  background: #ffb703;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* HOVER (desktop) */
+.feature-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 12px rgba(255, 183, 3, 0.6);
+}
+
+/* ACTIVE (tap feedback) */
+.feature-btn:active {
+  transform: scale(0.97);
+}
+
+/* KEYBOARD FOCUS (very important) */
+.feature-btn:focus {
+  outline: 4px solid #ffffff;
+  outline-offset: 4px;
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 768px) {
+  .features-grid {
+    grid-template-columns: 1fr;   /* single column */
+  }
+
+  .feature-btn {
+    font-size: 1.4rem;
+    padding: 30px 16px;
+    min-height: 120px;
+  }
+}
+
+/* ---------- LARGE MODE SUPPORT (if you reuse class) ---------- */
+.large .feature-btn {
+  font-size: 2rem;
+  min-height: 180px;
+}

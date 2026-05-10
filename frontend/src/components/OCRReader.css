@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.ocr-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+/* TITLE */
+
+.title {
+  margin: 0 0 25px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* VIDEO */
+
+.video-wrapper {
+  width: 100%;
+  max-width: 750px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video {
+  width: 100%;
+  border-radius: 18px;
+  border: 4px solid #1e293b;
+  background: black;
+  object-fit: cover;
+  display: block;
+}
+
+/* BUTTONS */
+
+.controls {
+  width: 100%;
+  max-width: 750px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 25px;
+}
+
+.read-btn,
+.stop-btn {
+  flex: 1;
+  max-width: 220px;
+  border: none;
+  padding: 15px 20px;
+  font-size: 18px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: bold;
+}
+
+.read-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.read-btn:hover {
+  background: #1d4ed8;
+}
+
+.stop-btn {
+  background: #dc2626;
+  color: white;
+}
+
+.stop-btn:hover {
+  background: #b91c1c;
+}
+
+/* RESPONSE BOX */
+
+.response-box {
+  width: 100%;
+  max-width: 750px;
+  margin-top: 25px;
+  background: white;
+  color: black;
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.response-box h3 {
+  margin: 0 0 15px;
+  font-size: 22px;
+}
+
+/* TEXT AREA */
+
+.recognized-text {
+  width: 100%;
+  min-height: 180px;
+  border: none;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: black;
+  font-size: 18px;
+  line-height: 1.7;
+  font-weight: 500;
+  font-family: Arial, sans-serif;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .ocr-container {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+
+  .read-btn,
+  .stop-btn {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .recognized-text {
+    min-height: 150px;
+    font-size: 16px;
+  }
+}
